@@ -6,7 +6,7 @@ var numberToWord = (function () {
      function _init(l) {
           if (l != undefined)
                lang = l;
-          alg = require("algorithms/" + lang);
+          alg = require(lang);
      }
 
      function _getString() {
@@ -43,4 +43,4 @@ var numberToWord = (function () {
 if (module.parent)
      module.exports = numberToWord;
 else
-     console.log(numberToWord.init('en').setGender().convert(25).getString());
+     console.log(numberToWord.init('ru').setGender().convert(25).getString());
