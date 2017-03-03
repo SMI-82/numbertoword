@@ -61,4 +61,4 @@ var numberToWord = (function () {
 if (module.parent)
      module.exports = numberToWord;
 else
-     console.log(numberToWord.init('ua').setGender().convert('123').getArray());
+     console.log(numberToWord.init().setGender().convert(1234567890).getString());
