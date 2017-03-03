@@ -1,12 +1,13 @@
 var numberToWord = (function () {
      var lang = "ru";
      var result;
-     var alg;
+     var alg, number;
+     var helpers = require("./helpers");
 
      function _init(l) {
           if (l != undefined)
                lang = l;
-          alg = require("./lib/" + lang + "smi");
+          alg = require("./lib/" + lang + "_smi");
      }
 
      function _getString() {
@@ -17,13 +18,30 @@ var numberToWord = (function () {
           return result;
      }
 
+     function _validate() {
+          number += "";
+          number = number.trim();
+          if (number == "undefined" || number == "")
+               return helpers.errors.missNumb[lang];
+          else if (/\D/.test(number))
+               return helpers.errors.nonNumeric[lang];
+          return true;
+     }
+
      return {
           init: function (lang) {
                _init(lang);
                return this;
           },
           convert: function (numb) {
-               result = alg.convert(numb);
+               number = numb;
+               var valid = _validate();
+               if (valid != true)
+                    throw new Error(helpers.errors.general[lang] + ": " + valid + "!");
+               else
+                    result = alg.convert(number).filter(function (x) {
+                         return x !== undefined && x !== null;
+                    });
                return this;
           },
           getString: function () {
@@ -43,4 +61,4 @@ var numberToWord = (function () {
 if (module.parent)
      module.exports = numberToWord;
 else
-     console.log(numberToWord.init().setGender().convert(25).getString());
+     console.log(numberToWord.init('ua').setGender().convert(123).getString());

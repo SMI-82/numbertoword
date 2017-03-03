@@ -1,6 +1,6 @@
 {
   "name": "numbertoword",
-  "version": "1.1.19",
+  "version": "1.2.0",
   "description": "convert number to word. You can change a gender. Languages 'ru', 'ua', 'en'. 'Ru' as default",
   "main": "index.js",
   "scripts": {
@@ -13,8 +13,8 @@
   "license": "ISC",
   "homepage": "https://bitbucket.org/Smi-82/numbertoword.js#readme",
   "devDependencies": {
-    "ensmi": "*",
-    "rusmi": "*",
-    "uasmi": "*"
+    "en_smi": "*",
+    "ru_smi": "*",
+    "ua_smi": "*"
   }
 }
