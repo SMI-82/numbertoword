@@ -43,8 +43,5 @@
     "trillion",
     "quadrillion",
     "quintillion"
-  ],
-  "err": {
-    "numb": "Not specified number"
-  }
+  ]
 }
