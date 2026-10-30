@@ -1,20 +1,53 @@
 {
   "name": "numbertoword",
-  "version": "1.2.0",
-  "description": "convert number to word. You can change a gender. Languages 'ru', 'ua', 'en'. 'Ru' as default",
+  "version": "2.0.0",
+  "description": "Convert non-negative integers to words in Russian, Ukrainian and English, with grammatical gender support",
+  "keywords": [
+    "number",
+    "words",
+    "number-to-words",
+    "numbers-to-words",
+    "spell",
+    "russian",
+    "ukrainian",
+    "english",
+    "ru",
+    "ua",
+    "en",
+    "propis",
+    "bigint"
+  ],
   "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "require": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "helpers.json",
+    "lib/",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "repository": {
-    "url": "git+https://Smi-82@bitbucket.org/Smi-82/numbertoword.js.git"
+    "type": "git",
+    "url": "https://bitbucket.org/Smi-82/numbertoword.js.git"
+  },
+  "bugs": {
+    "url": "https://bitbucket.org/Smi-82/numbertoword.js/issues"
   },
   "author": "smi",
   "license": "ISC",
-  "homepage": "https://bitbucket.org/Smi-82/numbertoword.js#readme",
-  "devDependencies": {
-    "en_smi": "*",
-    "ru_smi": "*",
-    "ua_smi": "*"
-  }
+  "homepage": "https://bitbucket.org/Smi-82/numbertoword.js#readme"
 }

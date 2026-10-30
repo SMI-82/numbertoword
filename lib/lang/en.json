@@ -1,5 +1,5 @@
 {
-  "text": {
+  "words": {
     "units": [
       "zero",
       "one",
@@ -12,7 +12,7 @@
       "eight",
       "nine"
     ],
-    "to20": [
+    "teens": [
       "eleven",
       "twelve",
       "thirteen",
@@ -23,7 +23,7 @@
       "eighteen",
       "nineteen"
     ],
-    "decade": [
+    "tens": [
       "ten",
       "twenty",
       "thirty",
@@ -33,10 +33,11 @@
       "seventy",
       "eighty",
       "ninety"
-    ]
+    ],
+    "hundred": "hundred",
+    "and": "and"
   },
-  "exponent": [
-    "...llion",
+  "scales": [
     "thousand",
     "million",
     "billion",

@@ -5,15 +5,35 @@
       "ua": "Помилка валідації",
       "en": "Validation Error"
     },
-    "missNumb": {
+    "missingNumber": {
       "ru": "Не указано число",
       "ua": "Не вказано число",
-      "en": "Not specified number"
+      "en": "No number specified"
     },
     "nonNumeric": {
       "ru": "Аргумент содержит нечисловые символы",
       "ua": "Аргумент містить нечислові символи",
       "en": "The argument contains non-numeric characters"
+    },
+    "invalidType": {
+      "ru": "Аргумент должен быть числом, BigInt или строкой",
+      "ua": "Аргумент має бути числом, BigInt або рядком",
+      "en": "The argument must be a number, bigint or string"
+    },
+    "unsafeNumber": {
+      "ru": "Число слишком большое для типа number, передайте его строкой",
+      "ua": "Число занадто велике для типу number, передайте його рядком",
+      "en": "The number is too large for the number type; pass it as a string"
+    },
+    "outOfRange": {
+      "ru": "Число вне поддерживаемого диапазона: не более {maxDigits} цифр",
+      "ua": "Число поза підтримуваним діапазоном: не більше {maxDigits} цифр",
+      "en": "The number is out of the supported range: at most {maxDigits} digits"
+    },
+    "invalidGender": {
+      "ru": "Недопустимый род, используйте 'm' или 'w'",
+      "ua": "Неприпустимий рід, використовуйте 'm' або 'w'",
+      "en": "Invalid gender, use 'm' or 'w'"
     }
   }
 }
