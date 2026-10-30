@@ -5,7 +5,7 @@
 ### Breaking changes
 
 - Invalid input now throws instead of returning wrong words:
-  - numbers longer than the language supports (ru: 102 digits, ua: 63, en: 21)
+  - numbers longer than the language supports (102 digits in every language)
     throw an `outOfRange` error; previously they produced "...llion" placeholders;
   - booleans, arrays, objects and other non-number/bigint/string values throw
     `invalidType`; previously they were coerced to strings;
@@ -52,6 +52,7 @@
 
 ### Added
 
+- Ukrainian and English support numbers up to 102 digits (10^99), the same as Russian.
 - `error.code` on every error thrown by the library.
 - TypeScript declarations (`index.d.ts`).
 - README.md, LICENSE, tests (`npm test`).

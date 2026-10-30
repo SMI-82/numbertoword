@@ -9,7 +9,7 @@ const numberToWord = require("../index.js");
 const ENTRY_POINT = path.join(__dirname, "..", "index.js");
 
 /** Largest supported digit count per language, derived from the scale tables. */
-const MAX_DIGITS = { ru: 102, ua: 63, en: 21 };
+const MAX_DIGITS = { ru: 102, ua: 102, en: 102 };
 
 const cases = {
     ru: [
@@ -256,6 +256,24 @@ for (const language of Object.keys(MAX_DIGITS)) {
         }, new RegExp(String(maxDigits)));
     });
 }
+
+test("all languages support the same number of digits", function () {
+    const limits = Object.keys(MAX_DIGITS).map(function (language) {
+        return MAX_DIGITS[language];
+    });
+    assert.ok(limits.every(function (limit) {
+        return limit === limits[0];
+    }));
+    const probe = "1" + "0".repeat(limits[0]);
+    for (const language of Object.keys(MAX_DIGITS)) {
+        assertThrowsCode(function () {
+            numberToWord.init(language).convert(probe);
+        }, "outOfRange");
+        assert.doesNotThrow(function () {
+            numberToWord.init(language).convert(probe.slice(1));
+        });
+    }
+});
 
 test("language code is case-insensitive", function () {
     assert.equal(numberToWord.init("RU").convert(2).getString(), "два");

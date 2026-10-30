@@ -101,13 +101,14 @@ numberToWord.init("ua").setGender("w").convert(22).getString();   // "двадц
 
 ## Supported range
 
-The largest number depends on the scale words available for each language:
+Every language supports numbers up to 102 digits (10^102 − 1); the largest
+scale word is 10^99:
 
 | Language | Max digits | Largest scale word  | Largest number       |
 |----------|-----------:|---------------------|----------------------|
 | `ru`     | 102        | дуотригинтиллион    | 10^102 − 1           |
-| `ua`     | 63         | ундевігінтильйон    | 10^63 − 1            |
-| `en`     | 21         | quintillion         | 10^21 − 1            |
+| `ua`     | 102        | дуотригінтильйон    | 10^102 − 1           |
+| `en`     | 102        | duotrigintillion    | 10^102 − 1           |
 
 Leading zeros do not count towards the limit. Longer numbers throw an
 `outOfRange` error.
@@ -140,8 +141,8 @@ try {
 numberToWord.init("ru").convert(2 ** 53);
 // Error: Ошибка валидации: Число слишком большое для типа number, передайте его строкой!
 
-numberToWord.init("en").convert("1" + "0".repeat(21));
-// Error: Validation Error: The number is out of the supported range: at most 21 digits!
+numberToWord.init("en").convert("1" + "0".repeat(102));
+// Error: Validation Error: The number is out of the supported range: at most 102 digits!
 
 numberToWord.init("de");
 // Error: Unsupported language "de". Supported languages: ru, ua, en
