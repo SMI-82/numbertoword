@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.1
+
+- The repository moved to GitHub: https://github.com/SMI-82/numbertoword.
+  No code changes.
+
 ## 2.0.0
 
 ### Breaking changes

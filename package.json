@@ -1,6 +1,6 @@
 {
   "name": "numbertoword",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Convert non-negative integers to words in Russian, Ukrainian and English, with grammatical gender support",
   "keywords": [
     "number",
@@ -42,12 +42,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://bitbucket.org/Smi-82/numbertoword.js.git"
+    "url": "git+https://github.com/SMI-82/numbertoword.git"
   },
   "bugs": {
-    "url": "https://bitbucket.org/Smi-82/numbertoword.js/issues"
+    "url": "https://github.com/SMI-82/numbertoword/issues"
   },
   "author": "smi",
   "license": "ISC",
-  "homepage": "https://bitbucket.org/Smi-82/numbertoword.js#readme"
+  "homepage": "https://github.com/SMI-82/numbertoword#readme"
 }
